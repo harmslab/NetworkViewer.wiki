@@ -1,1 +1,1 @@
-[Proposal 1](): Visualizing Trajectories
+[Proposal 1](https://github.com/harmslab/NetworkViewer/wiki/Proposal-1:-Visualizing-Trajectories): Visualizing Trajectories
